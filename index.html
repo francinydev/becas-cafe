@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beca's Café</title>
+<meta name="description" content="Beca's Café — cafeteria artesanal em Mauá, SP. Mais que café, um lugar para chamar de seu.">
+<meta name="theme-color" content="#7E2D1C">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Definições SVG reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="9"/>
+    </filter>
+    <symbol id="bean" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="12" rx="6.4" ry="10" fill="currentColor"/>
+      <path d="M12 2.6c-3 3.2 3 6.6 0 9.4s3 6.2 0 9.4" fill="none" stroke="#F5EEE6" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ring" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="86" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="500 40" filter="url(#rough)" transform="rotate(-60 100 100)"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#inicio" aria-label="Beca's Café — início"><img src="assets/logo.webp" alt="Logo Beca's Café" width="56" height="56"></a>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="main" id="menu" aria-label="Principal">
+      <ul>
+        <li><a class="lnk" href="#inicio">Início</a></li>
+        <li><a class="lnk" href="#historia">Nossa história</a></li>
+        <li><a class="lnk" href="#cardapio">Cardápio</a></li>
+        <li><a class="lnk" href="#experiencia">Experiência</a></li>
+        <li><a class="lnk" href="#avaliacoes">Avaliações</a></li>
+        <li><a class="lnk" href="#instagram">Instagram</a></li>
+        <li><a class="lnk" href="#localizacao">Localização</a></li>
+      </ul>
+      <a class="btn btn-primary" href="#localizacao">Venha nos conhecer</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <svg class="bean b1" aria-hidden="true"><use href="#bean"/></svg>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow rv">Cafeteria artesanal · Mauá, SP</span>
+      <h1 class="rv" style="--d:.1s">Beca's Café</h1>
+      <p class="tagline rv" style="--d:.15s">Mais que café, <em>um lugar para chamar de seu.</em></p>
+      <p class="sub rv" style="--d:.2s">Uma cafeteria feita de sonhos, sabores artesanais e momentos especiais. Esperamos por você no Beca's Café!</p>
+      <div class="cta rv" style="--d:.3s">
+        <a class="btn btn-primary" href="#historia">Conheça nossa história <svg><use href="#arrow"/></svg></a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=R.+Sorocaba%2C+35%2C+Mau%C3%A1%2C+SP%2C+09370-150" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+    </div>
+    <div class="hero-art rv" style="--d:.15s">
+      <div class="ring r1"><svg aria-hidden="true"><use href="#ring"/></svg></div>
+      <div class="arch"><img src="assets/fotos/hero-ambiente.jpg" alt="Pátio do Beca's Café cheio de clientes à mesa, sob guarda-chuvas coloridos e pergolado de madeira" fetchpriority="high" width="1100" height="1467" style="object-position:50% 45%"></div>
+      <div class="chip"><img src="assets/fotos/chip-croque.jpg" alt="Croque gratinado servido em prato artesanal" loading="lazy"></div>
+      <img class="seal" src="assets/logo.webp" alt="" aria-hidden="true">
+      <svg class="bean b2" aria-hidden="true"><use href="#bean"/></svg>
+      <svg class="bean b3" aria-hidden="true"><use href="#bean"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="about" id="sobre">
+  <div class="wrap about-grid">
+    <div class="about-photos rv">
+      <div class="ring"><svg aria-hidden="true"><use href="#ring"/></svg></div>
+      <div class="big"><img src="assets/fotos/pateo-clientes.jpg" alt="Pessoas reunidas ao redor de uma mesa no pátio do Beca's Café, sob pergolado de madeira" loading="lazy" width="387" height="516"></div>
+      <div class="small"><img src="assets/fotos/mural-parede.jpg" alt="Parede do Beca's Café com o nome da cafeteria e o mural de ramos de café, folhas e flores" loading="lazy" width="335" height="597"></div>
+    </div>
+    <div class="about-text rv" style="--d:.15s">
+      <span class="eyebrow">Sobre o Beca's Café</span>
+      <h2>Um sonho servido <em>em cada xícara.</em></h2>
+      <p>O Beca's Café nasceu de um sonho construído com dedicação, coragem e muito amor pela gastronomia. Mais do que servir cafés e delícias artesanais, queremos proporcionar momentos especiais, criar conexões e fazer com que cada pessoa se sinta em casa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HISTÓRIA -->
+<section class="story" id="historia">
+  <div class="wrap">
+    <div class="story-head rv">
+      <span class="eyebrow">Nossa história</span>
+      <h2>Uma história feita de coragem, <em>fé e muito café.</em></h2>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="rail" aria-hidden="true"><i></i></div>
+
+      <article class="step rv">
+        <div class="txt">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>Onde tudo começou</h3>
+          <p>Inicialmente, nossa empresa se chamava Mamma Mia e trabalhava com a venda de deliciosos caldos, antes da pandemia. Quando tudo voltou ao normal, retornamos aos nossos empregos, mas começamos a idealizar um novo projeto.</p>
+        </div>
+        <div class="pic"><svg class="orn" aria-hidden="true"><use href="#bean"/></svg></div>
+      </article>
+
+      <article class="step rv">
+        <div class="txt">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>A grande evolução</h3>
+          <p>Durante a pandemia, ampliamos nosso cardápio e começamos a trabalhar com cestas de café da manhã e caixas de frios. Assim nasceu a Beca's Gourmett.</p>
+        </div>
+        <div class="pic"></div>
+      </article>
+
+      <article class="step rv">
+        <div class="txt">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>A sonhada cafeteria</h3>
+          <p>Após três anos, surgiu o sonho de abrir uma cafeteria. Com muita dedicação, nasceu o Beca's Café. Kall se formou barista pelo Museu do Café, enquanto Jana se aprofundou na confeitaria e na cozinha artesanal.</p>
+        </div>
+        <div class="pic"><div class="ph"><img src="assets/fotos/equipe-camisa.jpg" alt="Equipe do Beca's Café de costas, com camiseta marrom estampada com a logo e o perfil @becascafe" loading="lazy"></div></div>
+      </article>
+
+      <article class="step rv">
+        <div class="txt">
+          <div class="num" aria-hidden="true">04</div>
+          <h3>A virada de chave</h3>
+          <p>Em um dia de grandes decisões, Jana deixou seu emprego CLT e Kall também foi desligado do trabalho. Com fé e coragem, decidiram investir no sonho e construir o Beca's Café.</p>
+        </div>
+        <div class="pic"></div>
+      </article>
+
+      <article class="step last rv">
+        <div class="txt">
+          <div class="num" aria-hidden="true">05</div>
+          <h3>E é apenas o início!</h3>
+          <p>Nossa jornada continua! Muitas novidades ainda estão por vir. Seguimos com gratidão por tudo que superamos e por cada pessoa que acompanha nossa história.</p>
+        </div>
+        <div class="pic"><div class="ph"><img src="assets/fotos/cafe-sendo-coado.jpg" alt="Barista coando café com chaleira, ao fundo guarda-chuvas coloridos" loading="lazy"></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- RECONHECIMENTO -->
+<section class="award" aria-labelledby="award-t">
+  <svg class="bean b1" aria-hidden="true"><use href="#bean"/></svg>
+  <svg class="bean b2" aria-hidden="true"><use href="#bean"/></svg>
+  <svg class="bean b3" aria-hidden="true"><use href="#bean"/></svg>
+  <div class="wrap">
+    <div class="stage rv">
+      <div class="ring"><svg aria-hidden="true" preserveAspectRatio="none"><use href="#ring"/></svg></div>
+      <div class="kick">Reconhecimento</div>
+      <div class="year" aria-hidden="true">2025</div>
+      <h2 id="award-t">Eleito o melhor café <em>de Mauá em 2025!</em></h2>
+    </div>
+  </div>
+</section>
+
+<!-- CARDÁPIO -->
+<section class="menu" id="cardapio">
+  <div class="wrap">
+    <div class="menu-top">
+      <div class="rv">
+        <span class="eyebrow">Cardápio</span>
+        <h2>Sabores que tornam <em>o dia mais especial.</em></h2>
+        <p class="menu-sub">Uma pausa, um café e algo delicioso para acompanhar.</p>
+      </div>
+      <figure class="menu-polaroid rv" style="--d:.15s">
+        <div class="polaroid"><span class="tape" aria-hidden="true"></span><img src="assets/fotos/polaroid-pratos.jpg" alt="Torrada de burrata com tomates e croque gratinado sobre a mesa de madeira" loading="lazy" width="399" height="501"></div>
+      </figure>
+    </div>
+
+    <div class="mnav" id="mnav">
+      <div class="mgroups" role="group" aria-label="Tipo de item">
+        <button class="mg on" type="button" data-g="bebidas" aria-pressed="true">Bebidas</button>
+        <button class="mg" type="button" data-g="comidinhas" aria-pressed="false">Comidinhas</button>
+      </div>
+      <div class="mchips" role="tablist" aria-label="Categorias do cardápio"><button class="mchip" role="tab" id="t-m1" aria-controls="m1" data-g="bebidas" data-p="m1" aria-selected="true" tabindex="0">Bebidas quentes</button><button class="mchip" role="tab" id="t-m2" aria-controls="m2" data-g="bebidas" data-p="m2" aria-selected="false" tabindex="-1">Diversos</button><button class="mchip" role="tab" id="t-m4" aria-controls="m4" data-g="bebidas" data-p="m4" aria-selected="false" tabindex="-1">Sabores do verão</button><button class="mchip" role="tab" id="t-m5" aria-controls="m5" data-g="bebidas" data-p="m5" aria-selected="false" tabindex="-1">Geladas especiais</button><button class="mchip" role="tab" id="t-m6" aria-controls="m6" data-g="bebidas" data-p="m6" aria-selected="false" tabindex="-1">Frappés</button><button class="mchip" role="tab" id="t-m7" aria-controls="m7" data-g="bebidas" data-p="m7" aria-selected="false" tabindex="-1">Soft drink</button><button class="mchip" role="tab" id="t-m8" aria-controls="m8" data-g="comidinhas" data-p="m8" aria-selected="false" tabindex="-1" hidden>Pão de queijo</button><button class="mchip" role="tab" id="t-m9" aria-controls="m9" data-g="comidinhas" data-p="m9" aria-selected="false" tabindex="-1" hidden>Pão do Kali</button><button class="mchip" role="tab" id="t-m10" aria-controls="m10" data-g="comidinhas" data-p="m10" aria-selected="false" tabindex="-1" hidden>Sanduíches e autorais</button><button class="mchip" role="tab" id="t-m11" aria-controls="m11" data-g="comidinhas" data-p="m11" aria-selected="false" tabindex="-1" hidden>Tostex</button><button class="mchip" role="tab" id="t-m12" aria-controls="m12" data-g="comidinhas" data-p="m12" aria-selected="false" tabindex="-1" hidden>Ciabatta</button><button class="mchip" role="tab" id="t-m13" aria-controls="m13" data-g="comidinhas" data-p="m13" aria-selected="false" tabindex="-1" hidden>Brunch Beca&#x27;s</button><button class="mchip" role="tab" id="t-m14" aria-controls="m14" data-g="comidinhas" data-p="m14" aria-selected="false" tabindex="-1" hidden>Croissant doce</button><button class="mchip" role="tab" id="t-m15" aria-controls="m15" data-g="comidinhas" data-p="m15" aria-selected="false" tabindex="-1" hidden>Confeitaria</button><button class="mchip" role="tab" id="t-m16" aria-controls="m16" data-g="comidinhas" data-p="m16" aria-selected="false" tabindex="-1" hidden>Waffle</button></div>
+    </div>
+
+    <div class="mpanels" id="mpanels"><section class="mpanel" role="tabpanel" id="m1" aria-labelledby="t-m1"><div class="mhead"><div><h3>Bebidas quentes</h3></div><span class="mcount">16 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 33h22v6a10 10 0 0 1-10 10h-2a10 10 0 0 1-10-10z" /><path d="M41 35h2a4 4 0 0 1 0 8h-3"/><path d="M13 53h34"/><path d="M21 20h18l-3.500 10h-11z" fill="#F5EEE6" fill-opacity="0.9"/><path d="M24 25h12M30 30v3"/></g></svg></div><div class="bd"><div class="hd"><h4>COADINHO</h4><span class="price">R$ 8</span></div><p>Café coado no coador de pano (90ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 8h26l-7 15H26z" fill="#C9974F" fill-opacity="0.25"/><path d="M23 13h18M32 23v4"/><path d="M22 36h20v5a10 10 0 0 1-10 10 10 10 0 0 1-10-10z"/><path d="M42 38h2a4 4 0 0 1 0 8h-2"/></g></svg></div><div class="bd"><div class="hd"><h4>COADO ESPECIAL</h4><span class="price">R$ 15</span></div><p>Café especial acima de 85 pontos. Métodos de extração: Aeropress, prensa francesa, Clever ou Hario V60 (200ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="13" fill="#C9974F" fill-opacity="0.28"/><path d="M28 19v-9h8v9M26 8h12"/><path d="M20 32h24"/><path d="M32 45v8M22 54h20"/><circle cx="28" cy="38" r="1.1" fill="#7E2D1C" stroke="none"/><circle cx="35" cy="36" r="1.1" fill="#7E2D1C" stroke="none"/><circle cx="31" cy="41" r="1.1" fill="#7E2D1C" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>EXPERIÊNCIA GLOBINHO</h4><span class="price">R$ 19</span></div><p>Café especial acima de 85 pontos extraído no método globinho.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 33h22v6a10 10 0 0 1-10 10h-2a10 10 0 0 1-10-10z" fill="#4A1A10" fill-opacity="0.35"/><path d="M41 35h2a4 4 0 0 1 0 8h-3"/><path d="M13 53h34"/><path d="M27 25c-2-2 2-4 0-7M34 25c-2-2 2-4 0-7"/></g></svg></div><div class="bd"><div class="hd"><h4>ESPRESSO</h4><span class="price">R$ 8</span></div><p>Espresso de café especial (80ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12h24l-3.5 42h-17z" fill="#4A1A10" fill-opacity="0.12"/><path d="M21.500 28h21l-2.200 26H23.600z" fill="#C9974F" fill-opacity="0.35"/><path d="M22 28h20"/><path d="M46 20h3a4 4 0 0 1 0 12h-4"/></g></svg></div><div class="bd"><div class="hd"><h4>CAFÉ COM LEITE</h4><span class="price">R$ 9</span></div><p>Espresso e leite vaporizado (180ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 27h28v9a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z" fill="#C9974F" fill-opacity="0.18"/><path d="M42 30h3.5a5 5 0 0 1 0 10H41"/><path d="M11 52h34"/><path d="M28 31.5c-2.2-2.6-6-.3-3.4 2.6L28 38l3.4-3.9c2.6-2.9-1.2-5.2-3.4-2.6z" fill="#7E2D1C" fill-opacity="0.35"/><path d="M25 21c-3-3 3-5 0-9M33 21c-3-3 3-5 0-9"/></g></svg></div><div class="bd"><div class="hd"><h4>CAPUCCINO DO BARISTA</h4><span class="price">R$ 12</span></div><p>Feito na casa com o cuidado e o carinho do barista. Uma bebida leve, doce e acolhedora.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 27h28v9a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z" /><path d="M42 30h3.5a5 5 0 0 1 0 10H41"/><path d="M11 52h34"/><path d="M14 27c1-6 27-6 28 0"/><circle cx="21" cy="24" r="1" fill="#7E2D1C" stroke="none"/><circle cx="27" cy="22.6" r="1" fill="#7E2D1C" stroke="none"/><circle cx="33" cy="22.6" r="1" fill="#7E2D1C" stroke="none"/><circle cx="38" cy="24.4" r="1" fill="#7E2D1C" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>CAPUCCINO TRADICIONAL</h4><span class="price">R$ 10</span></div><p>Espresso, leite vaporizado, creme do leite, cacau 50% e canela pulverizados (180ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 27h28v9a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z" fill="#4A1A10" fill-opacity="0.3"/><path d="M42 30h3.5a5 5 0 0 1 0 10H41"/><path d="M11 52h34"/><path d="M17 27c-1-4 3-6 6-7 0-3 3-5 6-6 1 3 5 4 6 6 3 1 6 3 5 7" fill="#FFFFFF" fill-opacity="0.9"/><path d="M19 34l4.500 4 4.500-4 4.500 4 4.500-4"/></g></svg></div><div class="bd"><div class="hd"><h4>CAPUCCINO NUTELLA</h4><span class="price">R$ 17</span></div><p>Espresso, leite vaporizado, creme do leite, Nutella, cacau 50% e canela pulverizados, finalizado com chantilly (220ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 27h28v9a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z" fill="#C9974F" fill-opacity="0.3"/><path d="M42 30h3.5a5 5 0 0 1 0 10H41"/><path d="M11 52h34"/><path d="M17 27c-1-4 3-6 6-7 0-3 3-5 6-6 1 3 5 4 6 6 3 1 6 3 5 7" fill="#FFFFFF" fill-opacity="0.9"/><path d="M19 27v6M33 27v4M39 27v7"/></g></svg></div><div class="bd"><div class="hd"><h4>CAPUCCINO DOCE DE LEITE</h4><span class="price">R$ 15</span></div><p>Espresso, leite vaporizado, creme do leite, doce de leite, cacau e canela pulverizados, finalizado com chantilly (220ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 27h28v9a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z" fill="#4A1A10" fill-opacity="0.45"/><path d="M42 30h3.5a5 5 0 0 1 0 10H41"/><path d="M11 52h34"/><path d="M25 21c-3-3 3-5 0-9M33 21c-3-3 3-5 0-9"/><rect x="21" y="35" width="14" height="8" rx="1.500" fill="#F5EEE6" fill-opacity="0.6"/><path d="M28 35v8"/></g></svg></div><div class="bd"><div class="hd"><h4>CHOCOLATE QUENTE</h4><span class="price">R$ 10</span></div><p>Leite vaporizado e cacau 50% (200ml). Adicione chantilly + R$ 3,00.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 27h28v9a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z" fill="#4A1A10" fill-opacity="0.32"/><path d="M42 30h3.5a5 5 0 0 1 0 10H41"/><path d="M11 52h34"/><rect x="19" y="20" width="8" height="7" rx="2.500" fill="#FFFFFF" fill-opacity="0.9"/><rect x="29" y="19" width="8" height="8" rx="2.500" fill="#FFFFFF" fill-opacity="0.9"/><path d="M22 41h12"/></g></svg></div><div class="bd"><div class="hd"><h4>CHOCOLATE CREMOSO</h4><span class="price">R$ 17</span></div><p>Chocolate cremoso, bem quentinho, finalizado com marshmallow (180ml). Adicione chantilly + R$ 3,00.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 27h28v9a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z" fill="#4A1A10" fill-opacity="0.28"/><path d="M42 30h3.5a5 5 0 0 1 0 10H41"/><path d="M11 52h34"/><path d="M28 6c-4 5-5 7-5 9.500a5 5 0 0 0 10 0c0-2.500-1-4.500-5-9.500z"/><path d="M21 38h14"/></g></svg></div><div class="bd"><div class="hd"><h4>CHOCONHAQUE</h4><span class="price">R$ 12</span></div><p>Leite vaporizado, cacau 50% e dose de conhaque (200ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 27h28v9a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z" fill="#4A1A10" fill-opacity="0.2"/><path d="M42 30h3.5a5 5 0 0 1 0 10H41"/><path d="M11 52h34"/><path d="M14 27c1-6 27-6 28 0"/><path d="M19 33c3 3 5-3 8 0s5-3 8 0"/><path d="M25 17c-3-3 3-5 0-9M33 17c-3-3 3-5 0-9"/></g></svg></div><div class="bd"><div class="hd"><h4>MOCCACINO</h4><span class="price">R$ 16</span></div><p>Calda de chocolate ou caramelo, espresso, leite vaporizado – 220ml.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 32h34v3a15 15 0 0 1-15 15h-4a15 15 0 0 1-15-15z" fill="#D98B2F" fill-opacity="0.18"/><path d="M45 35h2.5a4.5 4.5 0 0 1 0 9H43"/><path d="M9 53h38"/><circle cx="47" cy="24" r="7" fill="#D98B2F" fill-opacity="0.35"/><path d="M47 17v14M40 24h14M42.1 19.1l9.8 9.8M51.9 19.1l-9.8 9.8"/><path d="M22 24c-2-3 2-4 0-7M28 24c-2-3 2-4 0-7"/></g></svg></div><div class="bd"><div class="hd"><h4>CHÁ – SIDREIRA OU MATE</h4><span class="price">R$ 7</span></div><p>Infusão em água quente com um toque de laranja (200ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 32h34v3a15 15 0 0 1-15 15h-4a15 15 0 0 1-15-15z" fill="#6F8A4E" fill-opacity="0.15"/><path d="M45 35h2.5a4.5 4.5 0 0 1 0 9H43"/><path d="M9 53h38"/><path d="M34 27V17"/><rect x="31" y="9" width="8" height="8" rx="1.500"/><path d="M16 36h24"/></g></svg></div><div class="bd"><div class="hd"><h4>CHÁ – TWININGS</h4><span class="price">R$ 9</span></div><p>O famoso e delicioso chá inglês disponível em alguns sabores, consulte.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 27h28v9a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12z" fill="#C9974F" fill-opacity="0.28"/><path d="M42 30h3.5a5 5 0 0 1 0 10H41"/><path d="M11 52h34"/><path d="M47 8l1.700 4 4.200.3-3.200 2.700 1 4.100-3.700-2.300-3.700 2.300 1-4.100-3.200-2.700 4.200-.3z"/><path d="M21 38h14"/><path d="M21 21c-3-3 3-5 0-9M29 21c-3-3 3-5 0-9"/></g></svg></div><div class="bd"><div class="hd"><h4>CHÁ LATTE</h4><span class="price">R$ 16</span></div><p>Chá preto com 5 especiarias (180ml).</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m2" aria-labelledby="t-m2" hidden><div class="mhead"><div><h3>Diversos</h3></div><span class="mcount">2 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M27 6h10v9l5 7v32H22V22l5-7z" fill="#C8442F" fill-opacity="0.2"/><path d="M22 28h20M22 44h20"/><circle cx="32" cy="36" r="3"/></g></svg></div><div class="bd"><div class="hd"><h4>REFRIGERANTE</h4><span class="price">R$ 8</span></div><p>Consulte disponíveis.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8c-9 11-12 16-12 22a12 12 0 0 0 24 0c0-6-3-11-12-22z" fill="#7BA7C9" fill-opacity="0.3"/><path d="M26 34a6 6 0 0 0 6 6" /><path d="M10 54c4-3 6 3 10 0s6 3 10 0 6 3 10 0 6 3 10 0"/></g></svg></div><div class="bd"><div class="hd"><h4>ÁGUA COM OU SEM GÁS</h4><span class="price">R$ 5</span></div></div></li></ul></section><section class="mpanel" role="tabpanel" id="m4" aria-labelledby="t-m4" hidden><div class="mhead"><div><h3>Sabores do verão</h3></div><span class="mcount">7 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12h24l-3.5 42h-17z" fill="#C8506E" fill-opacity="0.3"/><circle cx="45" cy="14" r="6.5" fill="#E3C257" fill-opacity="0.35"/><path d="M45 7.5v13.0M38.5 14h13.0M40.5 9.4l9.1 9.1M49.5 9.4l-9.1 9.1"/><path d="M41 4l-4 38"/><rect x="25" y="20" width="7" height="7" rx="1.500" transform="rotate(-12 28 23)"/><rect x="33" y="29" width="7" height="7" rx="1.500" transform="rotate(10 36 32)"/><circle cx="27" cy="44" r="1.500"/><circle cx="34" cy="38" r="1.200"/><circle cx="29" cy="32" r="1"/><circle cx="36" cy="47" r="1"/></g></svg></div><div class="bd"><div class="hd"><h4>PINK LEMONADE</h4><span class="price">R$ 16</span></div><p>Syrup de limão rosa, limão espremido, água gaseificada e gelo (refrescante).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 22h30l-3.5 32h-23z" fill="#6F8A4E" fill-opacity="0.2"/><path d="M18 20c0-6 6-9 11-8-.5 6-4 10-11 8z" fill="#6F8A4E" fill-opacity="0.6" transform="rotate(-20 18 20)"/><path d="M30 18c0-6 6-9 11-8-.5 6-4 10-11 8z" fill="#6F8A4E" fill-opacity="0.6" transform="rotate(30 30 18)"/><circle cx="27" cy="46" r="1.500"/><circle cx="34" cy="38" r="1.200"/><circle cx="29" cy="32" r="1"/><circle cx="36" cy="47" r="1"/><path d="M44 12l8 8-4 6-8-8z" fill="#6F8A4E" fill-opacity="0.5"/></g></svg></div><div class="bd"><div class="hd"><h4>LIMONETO BECA&#x27;S</h4><span class="price">R$ 16</span></div><p>Syrup limão siciliano, limão tai espremido, água gaseificada e gelo (refrescante).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12h24l-3.5 42h-17z" fill="#FFFFFF" fill-opacity="0.9"/><path d="M21.500 26h21l-2.700 28H24.200z" fill="#E3C257" fill-opacity="0.4"/><circle cx="45" cy="15" r="6" fill="#E3C257" fill-opacity="0.35"/><path d="M45 9v12M39 15h12M40.8 10.8l8.4 8.4M49.2 10.8l-8.4 8.4"/><circle cx="27" cy="44" r="1.500"/><circle cx="34" cy="38" r="1.200"/><circle cx="29" cy="32" r="1"/><circle cx="36" cy="47" r="1"/></g></svg></div><div class="bd"><div class="hd"><h4>LIMONADA SUÍÇA</h4><span class="price">R$ 19</span></div><p>Limão, leite condensado e gelo (refrescante).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12h24l-3.5 42h-17z" fill="#C9974F" fill-opacity="0.2"/><path d="M21.200 30h21.600l-2.300 24H23.500z" fill="#C9974F" fill-opacity="0.45"/><path d="M22 14c3 4 5-2 8 2s5-3 8 1 4-2 5-1"/><rect x="25" y="34" width="7" height="7" rx="1.500" transform="rotate(-12 28 37)"/><rect x="33" y="42" width="7" height="7" rx="1.500" transform="rotate(10 36 45)"/><path d="M41 4l-4 38"/></g></svg></div><div class="bd"><div class="hd"><h4>CARAMEL ICED LATTE</h4><span class="price">R$ 18</span></div><p>Cobertura de caramelo, leite gelado espumado, dose de espresso e gelo (muito delícia!).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12h24l-3.5 42h-17z" fill="#4A1A10" fill-opacity="0.15"/><path d="M21.200 28h21.600l-2.300 26H23.500z" fill="#4A1A10" fill-opacity="0.35"/><rect x="25" y="30" width="7" height="7" rx="1.500" transform="rotate(-12 28 33)"/><rect x="33" y="40" width="7" height="7" rx="1.500" transform="rotate(10 36 43)"/><ellipse cx="32" cy="8" rx="5" ry="4.500" fill="#C9974F" fill-opacity="0.55"/><path d="M28 6c2-2 6-2 8 0"/><circle cx="22" cy="13" r="1.2" fill="#4A1A10" stroke="none"/><circle cx="26" cy="13.2" r="1.2" fill="#4A1A10" stroke="none"/><circle cx="38" cy="13.2" r="1.2" fill="#4A1A10" stroke="none"/><circle cx="42" cy="13" r="1.2" fill="#4A1A10" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>AVELA ICED LATTE</h4><span class="price">R$ 20</span></div><p>Syrup de avelã, leite gelado espumado, dose de espresso e gelo, bordinha de creme de avelã.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 22h30l-3.5 32h-23z" fill="#D98B2F" fill-opacity="0.22"/><circle cx="46" cy="22" r="7" fill="#D98B2F" fill-opacity="0.35"/><path d="M46 15v14M39 22h14M41.1 17.1l9.8 9.8M50.9 17.1l-9.8 9.8"/><path d="M24 27V17"/><rect x="21" y="9" width="8" height="8" rx="1.500"/><rect x="25" y="32" width="7" height="7" rx="1.500" transform="rotate(-12 28 35)"/><rect x="33" y="29" width="7" height="7" rx="1.500" transform="rotate(10 36 32)"/></g></svg></div><div class="bd"><div class="hd"><h4>CHÁ GELADO</h4><span class="price">R$ 19</span></div><p>Earl grey, batido com suco natural de laranja, mel e cubos de gelo (refrescante).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 24h24l-3 30H23z" fill="#E3C257" fill-opacity="0.22"/><path d="M21.500 36h21L41 54H23z" fill="#4A1A10" fill-opacity="0.3"/><circle cx="32" cy="24" r="6" fill="#E3C257" fill-opacity="0.35"/><path d="M32 18v12M26 24h12M27.8 19.8l8.4 8.4M36.2 19.8l-8.4 8.4"/><path d="M44 8v20M40 14h8M40 19h8" /></g></svg></div><div class="bd"><div class="hd"><h4>ESPRESSO VERÃO</h4><span class="price">R$ 18</span></div><p>Limão, espresso, mel e gelo (300ml).</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m5" aria-labelledby="t-m5" hidden><div class="mhead"><div><h3>Geladas especiais</h3></div><span class="mcount">5 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12h24l-3.5 42h-17z" fill="#D98B2F" fill-opacity="0.25"/><path d="M22 40h20l-1.200 14H23.200z" fill="#4A1A10" fill-opacity="0.4"/><circle cx="44" cy="14" r="6.5" fill="#D98B2F" fill-opacity="0.35"/><path d="M44 7.5v13.0M37.5 14h13.0M39.5 9.4l9.1 9.1M48.5 9.4l-9.1 9.1"/><rect x="25" y="22" width="7" height="7" rx="1.500" transform="rotate(-12 28 23)"/><rect x="33" y="29" width="7" height="7" rx="1.500" transform="rotate(10 36 32)"/></g></svg></div><div class="bd"><div class="hd"><h4>LARANJA DOFFEE</h4><span class="price">R$ 19</span></div><p>Espresso, suco de laranja natural, um toque de mel e gelo (300ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 22h16l-2 32H26z" fill="#C9974F" fill-opacity="0.2"/><path d="M26 14h12l2 8H24z"/><path d="M29 8h6v6h-6z"/><path d="M27 34h10M27 44h10"/><rect x="44" y="40" width="9" height="9" rx="2" transform="rotate(14 48 44)"/></g></svg></div><div class="bd"><div class="hd"><h4>ICED COFFEE</h4><span class="price">R$ 10</span></div><p>Espresso batido na coqueteleira com gelo e um toque do barista (200ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12h24l-3.5 42h-17z" fill="#D98B2F" fill-opacity="0.22"/><path d="M21 36h22l-1.500 18H22.500z" fill="#6F8A4E" fill-opacity="0.35"/><circle cx="45" cy="14" r="6" fill="#D98B2F" fill-opacity="0.35"/><path d="M45 8v12M39 14h12M40.8 9.8l8.4 8.4M49.2 9.8l-8.4 8.4"/><path d="M26 12c0-6 6-9 11-8-.5 6-4 10-11 8z" fill="#6F8A4E" fill-opacity="0.6" transform="rotate(-30 26 12)"/><circle cx="27" cy="44" r="1.500"/><circle cx="34" cy="38" r="1.200"/><circle cx="29" cy="32" r="1"/><circle cx="36" cy="47" r="1"/></g></svg></div><div class="bd"><div class="hd"><h4>BRASILEIRINHA</h4><span class="price">R$ 19</span></div><p>Suco de laranja natural, xarope de moca verde, água gaseificada e gelo (300ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 30h36c0 13-8 22-18 22S14 43 14 30z" fill="#4A1A10" fill-opacity="0.35"/><circle cx="32" cy="24" r="9" fill="#FFFFFF" fill-opacity="0.95"/><path d="M24 30c2 3 4-1 6 2s4-2 6 1"/><path d="M44 10c4 4 2 9-2 12"/><path d="M10 54h44"/></g></svg></div><div class="bd"><div class="hd"><h4>AFFOGATO</h4><span class="price">R$ 18</span></div><p>Sorvete de creme, &quot;affogado&quot; em café espresso e chantilly (bebida ou sobremesa?).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12h24l-3.5 42h-17z" fill="#4A1A10" fill-opacity="0.3"/><path d="M21 12c-1-3 2-5 5-5 .5-3 4-4 6-3 2-.5 5 1 5.500 3.500 3 0 5.500 2 4 5" fill="#FFFFFF" fill-opacity="0.9"/><path d="M24 28c3 3 5-3 8 0s5-3 8 0"/><path d="M41 4l-4 38"/><path d="M24 40c3 3 5-3 8 0s5-3 8 0"/></g></svg></div><div class="bd"><div class="hd"><h4>CHOCOLATÃO</h4><span class="price">R$ 13</span></div><p>Leite batido com gelo, cacau 50% finalizado com cobertura de chocolate e chantilly (350ml).</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m6" aria-labelledby="t-m6" hidden><div class="mhead"><div><h3>Frappés</h3></div><span class="mcount">3 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20h28l-3.500 34h-21z" fill="#4A1A10" fill-opacity="0.28"/><path d="M16 20h32"/><path d="M20 20c-1-5 3-8 7-8 1-4 7-5 9-1 5-.5 8 3 7 9" fill="#FFFFFF" fill-opacity="0.95"/><path d="M22 32h20M23 42h18"/><path d="M41 4l-4 38"/></g></svg></div><div class="bd"><div class="hd"><h4>CHOCONCINO</h4><span class="price">R$ 22</span></div><p>Sorvete de creme, espresso, gelo, cacau 50% finalizado com chantilly.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20h28l-3.500 34h-21z" fill="#C8506E" fill-opacity="0.28"/><path d="M16 20h32"/><circle cx="26" cy="15" r="3.200" fill="#C8506E" fill-opacity="0.55"/><circle cx="33" cy="13" r="3.200" fill="#C8506E" fill-opacity="0.55"/><circle cx="40" cy="15" r="3.200" fill="#C8506E" fill-opacity="0.55"/><path d="M22 14l3 2M30 10l3 3"/><path d="M41 4l-4 38"/><circle cx="27" cy="46" r="1.500"/><circle cx="34" cy="38" r="1.200"/><circle cx="29" cy="32" r="1"/><circle cx="36" cy="47" r="1"/></g></svg></div><div class="bd"><div class="hd"><h4>FRUTAS VERMELHAS</h4><span class="price">R$ 22</span></div><p>Sorvete de creme, leite gelado, syrup de frutas vermelhas e compota de frutas vermelhas feita pelo vovô.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20h28l-3.500 34h-21z" fill="#6F8A4E" fill-opacity="0.28"/><path d="M16 20h32"/><path d="M32 18c-7-6-14 2-9 9 2 3 5 3 9 1 4 2 7 2 9-1 5-7-2-15-9-9z" fill="#6F8A4E" fill-opacity="0.55"/><path d="M32 12c0-3 2-5 4-6"/><path d="M22 38c3 3 5-3 8 0s5-3 8 0"/></g></svg></div><div class="bd"><div class="hd"><h4>MAÇÃ VERDE</h4><span class="price">R$ 22</span></div><p>Sorvete de creme, leite gelado, syrup de maçã verde, gelo e um toque de cobertura de caramelo.</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m7" aria-labelledby="t-m7" hidden><div class="mhead"><div><h3>Soft drink</h3></div><span class="mcount">2 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12h24l-3.5 42h-17z" fill="#E3C257" fill-opacity="0.3"/><path d="M41 4l-4 38"/><circle cx="27" cy="44" r="1.500"/><circle cx="34" cy="38" r="1.200"/><circle cx="29" cy="32" r="1"/><circle cx="36" cy="47" r="1"/><path d="M44 8l8 5-5 7-6-6z" fill="#D98B2F" fill-opacity="0.5"/><path d="M22 30h20"/></g></svg></div><div class="bd"><div class="hd"><h4>SODA ITALIANA</h4><span class="price">R$ 12</span></div><p>Xarope de fruta, água gaseificada e gelo. Consulte sabores disponíveis (350ml).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 22h30l-3.5 32h-23z" fill="#D98B2F" fill-opacity="0.3"/><path d="M20 12h20v2a10 10 0 0 1-20 0z" fill="#D98B2F" fill-opacity="0.55"/><path d="M24 14h12M30 8v6"/><path d="M20 34h24"/></g></svg></div><div class="bd"><div class="hd"><h4>SUCO DE LARANJA</h4><span class="price">R$ 13</span></div><p>Suco de laranja natural (350ml).</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m8" aria-labelledby="t-m8" hidden><div class="mhead"><div><h3>Pão de queijo</h3></div><span class="mcount">2 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="38" r="10" fill="#C9974F" fill-opacity="0.35"/><circle cx="42" cy="38" r="10" fill="#C9974F" fill-opacity="0.35"/><circle cx="32" cy="24" r="10" fill="#C9974F" fill-opacity="0.35"/><circle cx="19" cy="36" r="1" fill="#7E2D1C" stroke="none"/><circle cx="24" cy="41" r="1" fill="#7E2D1C" stroke="none"/><circle cx="40" cy="35" r="1" fill="#7E2D1C" stroke="none"/><circle cx="45" cy="40" r="1" fill="#7E2D1C" stroke="none"/><circle cx="30" cy="22" r="1" fill="#7E2D1C" stroke="none"/><circle cx="35" cy="27" r="1" fill="#7E2D1C" stroke="none"/><path d="M8 52h48"/></g></svg></div><div class="bd"><div class="hd"><h4>PÃO DE QUEIJO DA VOVÓ</h4><span class="price">R$ 10</span></div><p>Nosso pão de queijo feito pela vovó Jana. É prensado e você pode finalizar com requeijão, goiabada, doce de leite ou meio a meio.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="21" fill="#C9974F" fill-opacity="0.28"/><path d="M32 11v42M11 32h42M17 17l30 30M47 17L17 47"/><path d="M20 26c4-4 6 2 10-1s6 3 10 0 5 4 4 8c-3 3-6-1-10 2s-8-2-12 0-6-4-2-9z" fill="#FFFFFF" fill-opacity="0.85"/><circle cx="26" cy="30" r="1.3" fill="#6F8A4E" stroke="none"/><circle cx="36" cy="29" r="1.3" fill="#6F8A4E" stroke="none"/><circle cx="32" cy="35" r="1.3" fill="#6F8A4E" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>MINIRINHO BECA&#x27;S</h4><span class="price">R$ 17</span></div><p>Waffle de pão de queijo caseiro, com requeijão cremoso e mussarela, finalizado no maçarico e orégano. Adicione mel + R$ 3,00.</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m9" aria-labelledby="t-m9" hidden><div class="mhead"><div><h3>Pão do Kali (caseiro)</h3></div><span class="mcount">4 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 24c-4-1-5-10 3-11 5-3 23-3 28 0 8 1 7 10 3 11v22a3 3 0 0 1-3 3H18a3 3 0 0 1-3-3z" fill="#C9974F" fill-opacity="0.28"/><rect x="25" y="28" width="14" height="10" rx="2" fill="#E3C257" fill-opacity="0.7"/><path d="M28 31h8"/></g></svg></div><div class="bd"><div class="hd"><h4>COM MANTEIGA</h4><span class="price">R$ 9</span></div><p>Fatia de pão caseiro com manteiga na chapa.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 24c-4-1-5-10 3-11 5-3 23-3 28 0 8 1 7 10 3 11v22a3 3 0 0 1-3 3H18a3 3 0 0 1-3-3z" fill="#C9974F" fill-opacity="0.28"/><path d="M23 38c-1-4 2-5 5-6 0-3 4-4 6-2 3-1 5 2 4 5 2 1 2 3 1 4z" fill="#FFFFFF" fill-opacity="0.95"/><path d="M44 14l-10 16"/></g></svg></div><div class="bd"><div class="hd"><h4>REQUELÃO</h4><span class="price">R$ 12</span></div><p>Fatia de pão caseiro na chapa, acompanha requeijão cremoso.</p></div></li><li class="mi" data-foto="assets/menu/dois-queijos.jpg"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 25h44v23a5 5 0 0 1-5 5H15a5 5 0 0 1-5-5z" fill="#C9974F" fill-opacity=".28"/><path d="M10 32h44M17 25c2-7 8-10 15-10s13 3 15 10" fill="#F5EEE6"/><path d="M19 36c3-3 5 3 8 0s5 3 8 0 5 3 8 0"/><circle cx="22" cy="22" r="2" fill="#C8442F" stroke="none"/><circle cx="42" cy="20" r="2" fill="#C8442F" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>DOIS QUEIJOS</h4><span class="price">R$ 17</span></div><p>Fatia de pão caseiro, com requeijão cremoso e mussarela, finalizado no maçarico, orégano e tomatinho.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 24c-4-1-5-10 3-11 5-3 23-3 28 0 8 1 7 10 3 11v22a3 3 0 0 1-3 3H18a3 3 0 0 1-3-3z" fill="#C9974F" fill-opacity="0.28"/><path d="M20 33c0-6 4-8 6 -8s9 3 8 8-4 7-7 7-10-2-7-7z" fill="#FFFFFF" fill-opacity="0.95"/><circle cx="28" cy="33" r="3" fill="#D98B2F" fill-opacity="0.8"/><path d="M34 38c0-6 4-8 6 -8s9 3 8 8-4 7-7 7-10-2-7-7z" fill="#FFFFFF" fill-opacity="0.95"/><circle cx="42" cy="38" r="3" fill="#D98B2F" fill-opacity="0.8"/><circle cx="20" cy="42" r="1" fill="#6F8A4E" stroke="none"/><circle cx="32" cy="44" r="1" fill="#6F8A4E" stroke="none"/><circle cx="46" cy="30" r="1" fill="#6F8A4E" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>OVOS CREMOSOS</h4><span class="price">R$ 18</span></div><p>Fatia de pão caseiro, na chapa, com 2 ovos cremosos, finalizado com orégano. Adicione 1 fatia de bacon + R$ 3,00.</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m10" aria-labelledby="t-m10" hidden><div class="mhead"><div><h3>Sanduíches e autorais</h3></div><span class="mcount">4 itens</span></div><ul class="mgrid"><li class="mi" data-foto="assets/menu/croque-le-beca-s.jpg"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 25 22 14h21l10 11v26H11z" fill="#C9974F" fill-opacity=".28"/><path d="M11 25h42M17 31h30M17 39h30"/><path d="M22 14c2-5 6-6 10-4s7 0 11 4" fill="#F5EEE6"/><path d="M24 19c2-3 5-3 8-1s6 1 9-1" stroke="#C9974F" stroke-width="3"/><path d="M18 46c4 3 7-2 11 1s7-2 11 1 6-2 8-1"/></g></svg></div><div class="bd"><div class="hd"><h4>CROQUE LE BECA&#x27;S</h4><span class="price">R$ 30</span></div><p>Gorgonzola, mussarela e molho bechamel feito na casa, delicioso pão artesanal. Tudo gratinado, finalizado no maçarico e um toque de geleia de pimenta (NOVIDADE E AUTORAL. O MAIS PEDIDO).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 28c0-8 38-8 38 0v2H13z" fill="#C9974F" fill-opacity="0.35"/><rect x="13" y="33" width="38" height="6" rx="3" fill="#8FA6C9" fill-opacity="0.5"/><path d="M13 42h38v2c0 6-38 6-38 0z"/><path d="M16 25c4 3 6-2 10 0s6 2 10 0 6 2 10 0"/><circle cx="22" cy="14" r="5" fill="#C8442F" fill-opacity="0.55"/><circle cx="20" cy="13" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="24" cy="15" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="22" cy="16.5" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="33" cy="12" r="5" fill="#C8442F" fill-opacity="0.55"/><circle cx="31" cy="11" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="35" cy="13" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="33" cy="14.5" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="44" cy="14" r="5" fill="#C8442F" fill-opacity="0.55"/><circle cx="42" cy="13" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="46" cy="15" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="44" cy="16.5" r="0.8" fill="#7E2D1C" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>CROQUE SIGNATURE</h4><span class="price">R$ 33</span></div><p>Salame, gorgonzola, mussarela e molho bechamel feito na casa, delicioso pão artesanal. Gratinado, finalizado no maçarico e um toque de geleia de pimenta (NOVIDADE E AUTORAL).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 28c0-8 38-8 38 0v2H13z" fill="#C9974F" fill-opacity="0.35"/><rect x="13" y="33" width="38" height="6" rx="3" fill="#C8442F" fill-opacity="0.35"/><path d="M13 42h38v2c0 6-38 6-38 0z"/><path d="M16 26c4 3 6-2 10 0s6 2 10 0 6 2 10 0"/><path d="M25 17c0-6 4-8 7 -8s10 3 9 8-4 7-8 7-11-2-8-7z" fill="#FFFFFF" fill-opacity="0.95"/><circle cx="34" cy="17" r="3" fill="#D98B2F" fill-opacity="0.8"/></g></svg></div><div class="bd"><div class="hd"><h4>CROQUE MADAME</h4><span class="price">R$ 31</span></div><p>Delicioso pão artesanal com molho bechamel feito na casa, presunto, mussarela, mais molho e mussarela gratinado, finalizado com ovo frito.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 28c0-8 38-8 38 0v2H13z" fill="#C9974F" fill-opacity="0.35"/><rect x="13" y="33" width="38" height="6" rx="3" fill="#C8442F" fill-opacity="0.28"/><path d="M13 42h38v2c0 6-38 6-38 0z"/><path d="M16 26c4 3 6-2 10 0s6 2 10 0 6 2 10 0"/><circle cx="24" cy="16" r="3.5" fill="#C8442F" fill-opacity="0.6"/><circle cx="34" cy="14" r="3.5" fill="#C8442F" fill-opacity="0.6"/><circle cx="40" cy="18" r="1.1" fill="#6F8A4E" stroke="none"/><circle cx="44" cy="15" r="1.1" fill="#6F8A4E" stroke="none"/><circle cx="28" cy="20" r="1.1" fill="#6F8A4E" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>CROQUE MONSIEUR</h4><span class="price">R$ 28</span></div><p>Delicioso pão artesanal com molho bechamel feito na casa, presunto, mussarela, mais molho e mussarela gratinado, finalizado com orégano e tomatinho.</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m11" aria-labelledby="t-m11" hidden><div class="mhead"><div><h3>Tostex (misto)</h3></div><span class="mcount">2 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h30L12 42z" fill="#C9974F" fill-opacity="0.3"/><path d="M20 18h16L20 34z" fill="#E3C257" fill-opacity="0.55"/><path d="M52 24v30H22z" fill="#C9974F" fill-opacity="0.3"/><path d="M48 32v18H30z" fill="#E3C257" fill-opacity="0.55"/></g></svg></div><div class="bd"><div class="hd"><h4>TOSTEX</h4><span class="price">R$ 16</span></div><p>Misto quente com presunto, mussarela e requeijão, no pão artesanal grelhado (pode ser frio também).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h30L12 42z" fill="#C9974F" fill-opacity="0.3"/><circle cx="22" cy="24" r="3.6" fill="#C8442F" fill-opacity="0.6"/><circle cx="27" cy="19" r="3.2" fill="#C8442F" fill-opacity="0.6"/><path d="M52 24v30H22z" fill="#C9974F" fill-opacity="0.3"/><circle cx="45" cy="42" r="3.6" fill="#C8442F" fill-opacity="0.6"/><circle cx="40" cy="48" r="3.2" fill="#C8442F" fill-opacity="0.6"/></g></svg></div><div class="bd"><div class="hd"><h4>TOSTEX POMODORO</h4><span class="price">R$ 18</span></div><p>Delicioso misto quente com presunto, mussarela, requeijão e rodelas de tomate. No pão artesanal grelhado (pode ser frio também).</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m12" aria-labelledby="t-m12" hidden><div class="mhead"><div><span class="msub">Pão de fermentação natural</span><h3>Ciabatta</h3></div><span class="mcount">3 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 40c0-13 11-19 25-19s25 6 25 19c0 4-3 7-6 7H13c-3 0-6-3-6-7z" fill="#C9974F" fill-opacity="0.28"/><circle cx="22" cy="36" r="5" fill="#C8442F" fill-opacity="0.55"/><circle cx="20" cy="35" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="24" cy="37" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="22" cy="38.5" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="34" cy="34" r="5" fill="#C8442F" fill-opacity="0.55"/><circle cx="32" cy="33" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="36" cy="35" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="34" cy="36.5" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="45" cy="38" r="4.5" fill="#C8442F" fill-opacity="0.55"/><circle cx="43" cy="37" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="47" cy="39" r="0.8" fill="#7E2D1C" stroke="none"/><circle cx="45" cy="40.5" r="0.8" fill="#7E2D1C" stroke="none"/><path d="M16 28c0-6 6-9 11-8-.5 6-4 10-11 8z" fill="#6F8A4E" fill-opacity="0.6" transform="rotate(-20 16 28)"/><circle cx="30" cy="24" r="2.800" fill="#C8442F" fill-opacity="0.7"/></g></svg></div><div class="bd"><div class="hd"><h4>PANNINI SALAME</h4><span class="price">R$ 29</span></div><p>Aquecido no forno, com queijo branco levemente maçaricado, salame, mix de folhas disponíveis, finalizado com tomatinho cereja e azeite.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 40c0-13 11-19 25-19s25 6 25 19c0 4-3 7-6 7H13c-3 0-6-3-6-7z" fill="#C9974F" fill-opacity="0.28"/><path d="M12 36c4 5 6-3 10 2s6-4 10 2 6-4 10 1 5-2 8 0v5H12z" fill="#E3C257" fill-opacity="0.75"/><path d="M22 24l3 8M34 22l3 8" /><path d="M48 8v10M44 12h8M44 16h8"/><circle cx="18" cy="40" r="1.5" fill="#7E2D1C" stroke="none"/><circle cx="30" cy="42" r="1.5" fill="#7E2D1C" stroke="none"/><circle cx="42" cy="41" r="1.5" fill="#7E2D1C" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>HONEY</h4><span class="price">R$ 23</span></div><p>Aquecido no forno, com queijo branco, mel e tominhos de amêndoas.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 40c0-13 11-19 25-19s25 6 25 19c0 4-3 7-6 7H13c-3 0-6-3-6-7z" fill="#C9974F" fill-opacity="0.28"/><path d="M12 33c4-4 8 2 12-1s8 3 12 0 8 3 12 0v8H12z" fill="#FFFFFF" fill-opacity="0.9"/><circle cx="22" cy="40" r="3.8" fill="#C8442F" fill-opacity="0.6"/><circle cx="34" cy="42" r="3.8" fill="#C8442F" fill-opacity="0.6"/><circle cx="45" cy="39" r="3.5" fill="#C8442F" fill-opacity="0.6"/><circle cx="28" cy="36" r="1.1" fill="#6F8A4E" stroke="none"/><circle cx="40" cy="37" r="1.1" fill="#6F8A4E" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>QUEIJO BRANCO BECA&#x27;S</h4><span class="price">R$ 22</span></div><p>Na chapa, queijo branco quente, rodelas de tomate e orégano.</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m13" aria-labelledby="t-m13" hidden><div class="mhead"><div><h3>Brunch Beca&#x27;s</h3></div><span class="mcount">1 item</span></div><div class="mnote"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Disponível de terça a sexta das 09h às 13h</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="32" r="20" fill="#FFFFFF" fill-opacity="0.6"/><circle cx="26" cy="32" r="13"/><path d="M17.5 31c0-6 4-8 5.5 -8s8.5 3 7.5 8-4 7-6.5 7-9.5-2-6.5-7z" fill="#FFFFFF" fill-opacity="0.95"/><circle cx="25" cy="31" r="3" fill="#D98B2F" fill-opacity="0.8"/><rect x="28" y="22" width="12" height="12" rx="3" transform="rotate(14 34 28)" fill="#C9974F" fill-opacity="0.4"/><circle cx="20" cy="42" r="3.200" fill="#C8506E" fill-opacity="0.55"/><circle cx="26" cy="44" r="3.200" fill="#C8506E" fill-opacity="0.55"/><path d="M46 40h12v4a6 6 0 0 1-6 6 6 6 0 0 1-6-6z" fill="#C9974F" fill-opacity="0.3"/><path d="M58 41h1.500a2.500 2.500 0 0 1 0 5H58"/></g></svg></div><div class="bd"><div class="hd"><h4>SÓ MENU</h4><span class="price">R$ 39</span></div><p>Pão de fermentação natural, ovos cremosos, iogurte com granola, compota de frutas vermelhas, mix de frutas do dia, bolo da vovó ou brownie e bebida (café com leite, coado, chá ou cappuccino tradicional ou cappuccino do barista). Recomendado para 1 pessoa.</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m14" aria-labelledby="t-m14" hidden><div class="mhead"><div><h3>Croissant doce</h3></div><span class="mcount">4 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 42c2-15 12-24 25-24s23 9 25 24c-3-1-5-3-7-6-3 2-6 2-9 0-3 3-7 3-10 0-3 2-6 2-9 0-2 3-4 5-8 6z" fill="#C9974F" fill-opacity="0.3"/><path d="M21 23l3 12M32 19v16M43 23l-3 12"/><circle cx="24" cy="15" r="3.200" fill="#C8506E" fill-opacity="0.55"/><circle cx="33" cy="12" r="3.200" fill="#C8506E" fill-opacity="0.55"/><circle cx="42" cy="15" r="3.200" fill="#C8506E" fill-opacity="0.55"/><path d="M16 46c4 3 6-3 10 0s6-3 10 0 6-3 10 0"/></g></svg></div><div class="bd"><div class="hd"><h4>NUTELLA E FRUTAS VERMELHAS</h4><span class="price">R$ 27</span></div><p>Nutella, morango ou compota de frutas vermelhas, finalizado com ganache de chocolate.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 42c2-15 12-24 25-24s23 9 25 24c-3-1-5-3-7-6-3 2-6 2-9 0-3 3-7 3-10 0-3 2-6 2-9 0-2 3-4 5-8 6z" fill="#C9974F" fill-opacity="0.3"/><path d="M21 23l3 12M32 19v16M43 23l-3 12"/><path d="M16 14c3 3 4-3 7 0s4-3 7 0 4-3 7 0 4-3 7 0" stroke="#C8442F"/><path d="M20 48c4 3 6-3 10 0s6-3 10 0"/></g></svg></div><div class="bd"><div class="hd"><h4>DOCE DE LEITE E BACON</h4><span class="price">R$ 27</span></div><p>Surpreenda-se! Doce de leite e 2 fatias de bacon. Finalizado com calda de caramelo.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 42c2-15 12-24 25-24s23 9 25 24c-3-1-5-3-7-6-3 2-6 2-9 0-3 3-7 3-10 0-3 2-6 2-9 0-2 3-4 5-8 6z" fill="#C9974F" fill-opacity="0.3"/><path d="M21 23l3 12M32 19v16M43 23l-3 12"/><ellipse cx="22" cy="14" rx="5" ry="3.500" fill="#E3C257" fill-opacity="0.7"/><ellipse cx="33" cy="12" rx="5" ry="3.500" fill="#E3C257" fill-opacity="0.7"/><ellipse cx="44" cy="14" rx="5" ry="3.500" fill="#E3C257" fill-opacity="0.7"/><circle cx="22" cy="14" r="0.9" fill="#7E2D1C" stroke="none"/><circle cx="33" cy="12" r="0.9" fill="#7E2D1C" stroke="none"/><circle cx="44" cy="14" r="0.9" fill="#7E2D1C" stroke="none"/><path d="M18 22c4-5 8-5 12-4s8 1 16 4" opacity=".0"/></g></svg></div><div class="bd"><div class="hd"><h4>BANOFFEE</h4><span class="price">R$ 25</span></div><p>Doce de leite, banana, canela polvilhada. Finalizado com calda de caramelo e chantilly.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 42c2-15 12-24 25-24s23 9 25 24c-3-1-5-3-7-6-3 2-6 2-9 0-3 3-7 3-10 0-3 2-6 2-9 0-2 3-4 5-8 6z" fill="#C9974F" fill-opacity="0.3"/><path d="M21 23l3 12M32 19v16M43 23l-3 12"/><path d="M14 36c4 3 8-1 12 2s8-2 12 1 8-1 12 2" fill="#D98B2F" fill-opacity="0.2" /><path d="M20 44v5M32 46v6M44 44v4"/></g></svg></div><div class="bd"><div class="hd"><h4>DOCE DE LEITE</h4><span class="price">R$ 25</span></div><p>Doce de leite. Finalizado com calda de caramelo.</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m15" aria-labelledby="t-m15" hidden><div class="mhead"><div><h3>Confeitaria</h3></div><span class="mcount">5 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 34h40v14a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2z" fill="#C9974F" fill-opacity="0.28"/><path d="M12 42h40"/><path d="M12 34c0-9 40-9 40 0" fill="#FFFFFF" fill-opacity="0.9"/><circle cx="32" cy="19" r="3" fill="#C8442F" fill-opacity="0.8"/><path d="M32 16c0-3 2-4 3-5"/></g></svg></div><div class="bd"><div class="hd"><h4>BOLO DA VOVÓ</h4><span class="price">R$ 9,00<small>(fatia)</small></span></div><p>Fatia do bolo delicioso feito pela vovó.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="21" fill="#C9974F" fill-opacity="0.32"/><circle cx="24" cy="24" r="2.6" fill="#4A1A10" stroke="none"/><circle cx="38" cy="22" r="2.6" fill="#4A1A10" stroke="none"/><circle cx="44" cy="34" r="2.6" fill="#4A1A10" stroke="none"/><circle cx="30" cy="36" r="2.6" fill="#4A1A10" stroke="none"/><circle cx="22" cy="40" r="2.6" fill="#4A1A10" stroke="none"/><circle cx="36" cy="45" r="2.6" fill="#4A1A10" stroke="none"/><circle cx="28" cy="29" r="2.6" fill="#4A1A10" stroke="none"/><path d="M13 28c-1-2 0-4 2-5M49 44c1 1 3 1 4 0" /></g></svg></div><div class="bd"><div class="hd"><h4>COOKIE CHOCOLATE CHIP</h4><span class="price">R$ 12</span></div><p>Cookie feito pela vovó, massa amanteigada, com gotas de chocolate ao leite, crocante por fora e macio por dentro.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m13 27 7-9h25l7 9-4 26H17z" fill="#4A1A10" fill-opacity=".45"/><path d="M13 27h39M18 34h28M17 43h30"/><path d="M20 18c3-4 6-4 9-2s6 2 9 0 6-2 8 2" fill="#C9974F" fill-opacity=".7"/><circle cx="25" cy="31" r="1.5" fill="#C9974F" stroke="none"/><circle cx="38" cy="39" r="1.5" fill="#C9974F" stroke="none"/></g></svg></div><div class="bd"><div class="hd"><h4>BROWNIE</h4><span class="price">R$ 7<small>(pequeno)</small></span></div><p>Pedaço do brownie produzido pela vovó, feito com cacau 50% e chocolate nobre.</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="30" width="40" height="22" rx="3" fill="#4A1A10" fill-opacity="0.4"/><circle cx="32" cy="22" r="10" fill="#FFFFFF" fill-opacity="0.95"/><path d="M23 29c2 3 4-1 6 2s4-2 6 1"/><path d="M16 42c4 3 6-3 10 0s6-3 10 0 6-3 10 0"/></g></svg></div><div class="bd"><div class="hd"><h4>BROWNIE</h4><span class="price">R$ 15<small>(com sorvete)</small></span></div><p>Pedaço do brownie da vovó quentinho, com bola de sorvete e ganache de chocolate (delícia).</p></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 30h46c0 13-9 22-23 22S9 43 9 30z" fill="#FFFFFF" fill-opacity="0.9"/><circle cx="20" cy="31" r="1.6" fill="#C9974F" stroke="none"/><circle cx="26" cy="34" r="1.6" fill="#C9974F" stroke="none"/><circle cx="34" cy="33" r="1.6" fill="#C9974F" stroke="none"/><circle cx="40" cy="35" r="1.6" fill="#C9974F" stroke="none"/><circle cx="30" cy="38" r="1.6" fill="#C9974F" stroke="none"/><circle cx="45" cy="32" r="1.6" fill="#C9974F" stroke="none"/><circle cx="24" cy="24" r="3.200" fill="#C8506E" fill-opacity="0.55"/><circle cx="34" cy="22" r="3.200" fill="#C8506E" fill-opacity="0.55"/><circle cx="43" cy="25" r="3.200" fill="#C8506E" fill-opacity="0.55"/><path d="M44 10l8-3"/><path d="M12 54h40"/></g></svg></div><div class="bd"><div class="hd"><h4>IOGURTE COM GRANOLA</h4><span class="price">R$ 16</span></div><p>Delicioso iogurte grego com granola, porção de mix de frutas do dia e compota de frutas vermelhas feito pela vovó.</p></div></li></ul></section><section class="mpanel" role="tabpanel" id="m16" aria-labelledby="t-m16" hidden><div class="mhead"><div><h3>Waffle</h3></div><span class="mcount">3 itens</span></div><ul class="mgrid"><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="14" width="40" height="40" rx="8" fill="#C9974F" fill-opacity="0.3"/><path d="M25 14v40M38 14v40M12 27h40M12 40h40"/><path d="M12 22c5 5 9-1 14 3s9-2 14 2 8-1 12 1" fill="#D98B2F" fill-opacity="0.2"/><path d="M22 28v8M36 30v10M46 28v6"/></g></svg></div><div class="bd"><div class="hd"><h4>Com doce de leite</h4><span class="price">R$ 11</span></div></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="14" width="40" height="40" rx="8" fill="#C9974F" fill-opacity="0.3"/><path d="M25 14v40M38 14v40M12 27h40M12 40h40"/><path d="M12 24c5 5 9-1 14 3s9-2 14 2 8-1 12 1v6c-4 3-8-1-12 2s-9-2-14 0-9-1-14 1z" fill="#4A1A10" fill-opacity="0.55"/></g></svg></div><div class="bd"><div class="hd"><h4>Com Nutella</h4><span class="price">R$ 14</span></div></div></li><li class="mi"><div class="th"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke="#7E2D1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="22" width="40" height="32" rx="8" fill="#C9974F" fill-opacity="0.3"/><path d="M25 22v32M38 22v32M12 33h40M12 44h40"/><circle cx="32" cy="17" r="10" fill="#FFFFFF" fill-opacity="0.95"/><path d="M23 24c2 3 4-1 6 2s4-2 6 1"/><ellipse cx="32" cy="38" rx="5.500" ry="4.500" fill="#4A1A10" fill-opacity="0.55"/></g></svg></div><div class="bd"><div class="hd"><h4>Com creme de Avelã o sorvete</h4><span class="price">R$ 18</span></div></div></li></ul></section></div>
+
+    <div class="menu-cta rv">
+      <a class="btn btn-primary" href="https://www.instagram.com/becascafe/" target="_blank" rel="noopener">Conheça nosso Instagram <svg><use href="#arrow"/></svg></a>
+      <small>@becascafe · Imagens meramente ilustrativas.</small>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIÊNCIA -->
+<section class="exp" id="experiencia">
+  <div class="wrap exp-grid">
+    <div class="exp-pic rv">
+      <div class="ring"><svg aria-hidden="true"><use href="#ring"/></svg></div>
+      <div class="frame"><img src="assets/fotos/experiencia-guarda-chuvas.jpg" alt="Guarda-chuvas coloridos pendurados sobre o pátio iluminado do Beca's Café ao anoitecer" loading="lazy"></div>
+      <svg class="bean" aria-hidden="true"><use href="#bean"/></svg>
+    </div>
+    <div>
+      <span class="eyebrow rv">A experiência Beca's</span>
+      <h2 class="rv">Um espaço para <em>todos os momentos.</em></h2>
+      <div class="feats">
+        <article class="feat rv">
+          <div class="ic" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="12" rx="2.6" ry="3.6"/><ellipse cx="23" cy="12" rx="2.6" ry="3.6"/><ellipse cx="14" cy="7" rx="2.4" ry="3.4"/><ellipse cx="18" cy="7" rx="2.4" ry="3.4"/><path d="M16 15c-4 0-8 4.4-8 8 0 2.4 2.2 3.4 4.2 3 1.2-.3 2.6-.8 3.8-.8s2.6.5 3.8.8c2 .4 4.2-.6 4.2-3 0-3.6-4-8-8-8z"/></svg>
+          </div>
+          <div><h3>Pet Friendly</h3><p>Seu companheiro de quatro patas também é bem-vindo!</p></div>
+        </article>
+        <article class="feat rv" style="--d:.1s">
+          <div class="ic" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="7" width="20" height="14" rx="2"/><path d="M3 25h26"/></svg>
+          </div>
+          <div><h3>Office Friendly</h3><p>Um espaço para fazer uma pausa, estudar ou trabalhar.</p></div>
+        </article>
+        <article class="feat rv" style="--d:.2s">
+          <div class="ic" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 28V15"/><path d="M16 17C16 11 12 8 6 8c0 6 3 9 10 9z"/><path d="M16 14c0-5 3.5-8 10-8 0 5-3 8-10 8z"/></svg>
+          </div>
+          <div><h3>Opções veganas</h3><p>Alternativas para quem busca opções veganas.</p></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section class="reviews" id="avaliacoes" aria-labelledby="rev-t">
+  <div class="wrap">
+    <div class="rev-head rv">
+      <div>
+        <span class="eyebrow">Avaliações</span>
+        <h2 id="rev-t">Quem já passou por aqui <em>conta.</em></h2>
+      </div>
+      <div class="rev-score" id="rev-score" hidden></div>
+    </div>
+    <div class="rev-grid" id="rev-grid"></div>
+    <div class="rev-cta rv">
+      <a class="btn btn-ghost" id="rev-link" href="https://www.google.com/maps/search/?api=1&query=Beca%27s+Caf%C3%A9+Mau%C3%A1+SP" target="_blank" rel="noopener">Ver todas no Google <svg><use href="#arrow"/></svg></a>
+      <small>Avaliações publicadas por clientes no Google.</small>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="insta" id="instagram" aria-labelledby="ig-t">
+  <div class="wrap">
+    <div class="gal-head">
+      <div class="rv">
+        <span class="eyebrow">Instagram</span>
+        <h2 id="ig-t">Direto do nosso <em>@becascafe.</em></h2>
+      </div>
+      <a class="btn btn-ghost rv" href="https://www.instagram.com/becascafe/" target="_blank" rel="noopener">Visitar o Instagram <svg><use href="#arrow"/></svg></a>
+    </div>
+    <div class="ig-grid">
+      <a class="igpost rv" style="--d:0.0s" href="https://www.instagram.com/reel/DfkN6AZRulR/" target="_blank" rel="noopener" aria-label="Abrir o reel no Instagram">
+        <div class="ig-top"><img src="assets/logo.webp" alt="" width="40" height="40"><div><strong>becascafe</strong><small>Mauá, SP</small></div><span class="ig-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></span></div>
+        <div class="ig-img"><img src="assets/fotos/ig-post1.webp" alt="Café latte com arte na espuma, nas mãos de uma pessoa, com o texto Latte experiencie by Beca&#x27;s Café" loading="lazy"><span class="ig-play" aria-label="Reel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></div>
+        <p class="ig-cap">Como não gostar de um lugar desses? 🥹☕ Um ambiente aconchegante, cheio de charme, com comidinhas deliciosas e aquele clima que dá vontade de ficar por horas!<br><br>E sabe o melhor? É tudo isso que te espera na nossa tarde de boardgames no Beca&#x27;s Café! 🎲💛<br><br>Uma combinação perfeita de café, jogos, diversão e boas companhias.<br><br>📅 Dia 20/11, das 13h às 19h<br>📍 Rua sorocaba, 35, Mauá - Beca&#x27;s Café<br><br>A gente te espera para viver essa experiência com a gente! ✨</p>
+        <span class="ig-go">Ver no Instagram <svg><use href="#arrow"/></svg></span>
+      </a>
+      <a class="igpost rv" style="--d:0.1s" href="https://www.instagram.com/p/Dcln9QzEQLh/" target="_blank" rel="noopener" aria-label="Abrir o post no Instagram">
+        <div class="ig-top"><img src="assets/logo.webp" alt="" width="40" height="40"><div><strong>becascafe</strong><small>Mauá, SP</small></div><span class="ig-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></span></div>
+        <div class="ig-img"><img src="assets/fotos/ig-post2.jpg" alt="Pão tostado com ovos mexidos, bacon e tomate-cereja em prato sobre mesa de madeira" loading="lazy"></div>
+        <p class="ig-cap">Pão quentinho, ovos e bacon: combinação que não tem erro 😋🍞</p>
+        <span class="ig-go">Ver no Instagram <svg><use href="#arrow"/></svg></span>
+      </a>
+      <a class="igpost rv" style="--d:0.2s" href="https://www.instagram.com/reel/DXEvQpnEQgs/" target="_blank" rel="noopener" aria-label="Abrir o reel no Instagram">
+        <div class="ig-top"><img src="assets/logo.webp" alt="" width="40" height="40"><div><strong>becascafe</strong><small>Mauá, SP</small></div><span class="ig-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></span></div>
+        <div class="ig-img"><img src="assets/fotos/ig-post3.webp" alt="Guarda-chuvas coloridos suspensos no pátio do Beca&#x27;s, com o texto Um gostinho do que te espera no Beca&#x27;s" loading="lazy" style="object-position:center 70%"><span class="ig-play" aria-label="Reel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></div>
+        <p class="ig-cap">Segunda feira, já sinto cheirinho de café no ar.<br><br>Um cheirinho que acolhe e abraça a gente por dentro, um cheirinho que nos traz à memória lembranças tão boas, que nos transportam muitas vezes para um momento de saudade.<br><br>Era para ser um simples post, mas neste momento estou me lembrando das manhãs em que eu morava no quintal dos meus pais e todos os dias pela manhã meu pai fazia aquele cafezinho típico mineiro e gritava pela janela - JANE VEM TOMAR CAFÉ! Ele apontava o copo de requeijão cheio de café para mim, abria um largo sorriso e eu subia. Então nós dividíamos um momento de prosa, risadas e um bom cafezinho.<br>Quanta saudade eu sinto do meu pai e seu copo de café 🥰<br><br>Me conta, o cheirinho do café te faz lembrar de quem?</p>
+        <span class="ig-go">Ver no Instagram <svg><use href="#arrow"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+<dialog class="pm" id="pm" aria-labelledby="pm-t">
+  <button class="pm-x" type="button" aria-label="Fechar">×</button>
+  <div class="pm-body">
+    <div class="pm-img"><img id="pm-img" alt=""><span class="pm-ill" id="pm-ill">Imagem ilustrativa</span></div>
+    <div class="pm-txt">
+      <span class="pm-cat" id="pm-cat"></span>
+      <h3 id="pm-t"></h3>
+      <span class="price pm-price" id="pm-price"></span>
+      <p class="pm-desc" id="pm-desc"></p>
+      <a class="btn btn-primary" href="#localizacao" id="pm-go">Venha experimentar</a>
+    </div>
+  </div>
+</dialog>
+<dialog class="lb" id="lb" aria-label="Foto ampliada"><button type="button" aria-label="Fechar">×</button><img alt=""></dialog>
+
+<!-- LOCALIZAÇÃO -->
+<section class="where" id="localizacao">
+  <div class="wrap where-grid">
+    <div>
+      <span class="eyebrow rv">Localização e funcionamento</span>
+      <h2 class="rv">Estamos esperando <em>por você!</em></h2>
+      <dl class="info rv">
+        <div>
+          <dt>Endereço</dt>
+          <dd><address style="font-style:normal">R. Sorocaba, 35 — Matriz, Mauá — SP, 09370-150.</address></dd>
+        </div>
+        <div>
+          <dt>Telefone e WhatsApp</dt>
+          <dd><a href="tel:+5511973520737">(11) 97352-0737</a></dd>
+        </div>
+        <div>
+          <dt>Horários de funcionamento</dt>
+          <dd>
+            <table class="hours" id="hours">
+              <tr data-d="1"><td>Segunda-feira</td><td>Fechado</td></tr>
+              <tr data-d="2"><td>Terça-feira</td><td>12h às 19h</td></tr>
+              <tr data-d="3"><td>Quarta-feira</td><td>12h às 19h</td></tr>
+              <tr data-d="4"><td>Quinta-feira</td><td>09h às 19h</td></tr>
+              <tr data-d="5"><td>Sexta-feira</td><td>09h às 19h</td></tr>
+              <tr data-d="6"><td>Sábado</td><td>09h às 18h</td></tr>
+              <tr data-d="0"><td>Domingo</td><td>09h às 13h</td></tr>
+            </table>
+            <span class="status" id="status" aria-live="polite" hidden></span>
+          </dd>
+        </div>
+      </dl>
+      <div class="cta rv">
+        <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=R.+Sorocaba%2C+35%2C+Mau%C3%A1%2C+SP%2C+09370-150" target="_blank" rel="noopener">Como chegar <svg><use href="#arrow"/></svg></a>
+        <a class="btn btn-ghost" href="https://wa.me/5511973520737?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Beca%27s%20Caf%C3%A9." target="_blank" rel="noopener">Fale conosco</a>
+      </div>
+    </div>
+    <div class="map rv" style="--d:.15s">
+      <div class="fallback"><p>Não foi possível carregar o mapa aqui.<br><a href="https://www.google.com/maps/search/?api=1&query=R.+Sorocaba%2C+35%2C+Mau%C3%A1%2C+SP%2C+09370-150" target="_blank" rel="noopener">Abrir no Google Maps</a></p></div>
+      <iframe title="Mapa com a localização do Beca's Café" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=R.+Sorocaba,+35,+Mau%C3%A1,+SP,+09370-150&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="logo" src="assets/logo.webp" alt="Logo Beca's Café" loading="lazy">
+        <p class="phrase">Feito com carinho, servido com amor.</p>
+      </div>
+      <div>
+        <h4>Visite</h4>
+        <ul>
+          <li>R. Sorocaba, 35 — Matriz</li>
+          <li>Mauá — SP, 09370-150</li>
+          <li><a href="tel:+5511973520737">(11) 97352-0737</a></li>
+          <li><a href="https://www.instagram.com/becascafe/" target="_blank" rel="noopener">Instagram @becascafe</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horários</h4>
+        <ul>
+          <li>Seg: Fechado</li>
+          <li>Ter e qua: 12h às 19h</li>
+          <li>Qui e sex: 09h às 19h</li>
+          <li>Sáb: 09h às 18h</li>
+          <li>Dom: 09h às 13h</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navegue</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#historia">Nossa história</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="yr">2026</span> Beca's Café. Todos os direitos reservados.</span>
+      <span>Mauá · São Paulo</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/menu.js" defer></script>
+<script src="js/modal.js" defer></script>
+<script src="js/avaliacoes.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
